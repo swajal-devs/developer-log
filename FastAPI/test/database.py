@@ -18,7 +18,6 @@ class userData(Base):
     sno=Column(Integer,primary_key=True,index=True)
     id_name=Column(String,ForeignKey("UserInfo.id_name"))
     usr_data=Column(String)
-    expiry=Column(Integer)
 Base.metadata.create_all(bind=engine)
 def get_db():
     db=local_session()
